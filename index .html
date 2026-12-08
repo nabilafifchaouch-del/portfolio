@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="styles.css">
+    <title>Hewen &amp; Nabila | Professional IT Portfolio</title>
+</head>
+
+<body>
+    <header  id ="webHeader">
+    <p class="team-name">Hewen &amp; Nabila</p>
+    <nav id="navbar">  <!-- Nav bar + Dark Mode Toggle -->
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education-and-experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="https://www.linkedin.com/in/nabila-afif-chaouch-7a147063/" target="_blank">LinkedIn</a></li>
+           <button id="darkModeToggle" type="button">Dark Mode</button>
+
+            
+        </ul>
+      
+    </nav>
+    </header>
+
+    <main>  <!-- Main content of the portfolio -->
+        <section id="home">
+            <h3>Professional IT Portfolio</h3>
+            <h1>Hewen &amp; Nabila</h1>
+            <h3>Information Technology | UMass Boston</h3>
+            <!-- Change dimensions as needed -->
+            <img src="images/profile1.jpg" alt="Profile Picture1" height="120" width="120">
+            <img src="images/profile2.jpeg" alt="Profile Picture2" height="120" width="120">
+            <p> We are Information Technology students at UMass Boston, interested in web development, data analytics,
+                 and innovative thechnology solutions. </p> <!-- Remember to change!!-->
+
+            <button id="projectsButton">View Our Projects</button>
+            
+        </section>
+
+        <section id="about">
+            <!-- Replace with your own content -->
+            <h2>About Us</h2>
+            <h3>Nabila</h3>
+            <p>I am interested in software development and the integration of technology into financial systems</p> <!-- Remember to change!!-->
+
+            <h3>Hewen</h3>
+            <p>Iam a first generation college student, 2nd year at UMass Boston, pursuing my degree in Inforamtion Technology, and interested in 
+                the tech industry.</p> <!-- Remember to change!---->
+        </section>
+
+        <section id="projectsSection">
+            <!-- Replace with your own content -->
+            <h2>Our Projects</h2>
+            <p>A showcase of our work and accomplishments.</p>
+
+      <div id="filters">
+        <button type="button" data-category="all" class="active">All</button>
+        <button type="button" data-category="Web">Web</button>
+        <button type="button" data-category="Business">Business</button>
+        <button type="button" data-category="Data">Data</button>
+       </div>
+                <div  id="projectCards" > </div>
+                    
+        </section>
+
+        <section id="skills">
+            <!-- Replace with your own content -->
+            <h2>Skills</h2>
+            <p>An overview of our technical and soft skills.</p>
+            <ul>
+                <li>HTML and CSS</li>
+                <li>JavaScript Fundamentals</li>
+                <li>SQL Fundamentals</li>
+                <li>Python Fundamentals</li>
+                <li>Linux  Fundamentals</li>
+                <li>Data Visualization</li>
+                <li>Financial Data Analysis</li>
+                <li>Teamwork and Communication</li>
+            </ul>
+        </section>
+
+        <section id="education-and-experience">
+            <!-- Replace with your own content -->
+            <h2>Education and Experience</h2>
+            <p>A summary of our educational backgrounds and professional experience.</p>
+            <table>
+                <thead>
+                    <tr>    <!-- Header row of table -->
+                       <th> Name </th>
+                        <th> Where </th>
+                        <th> Role/Degree </th>
+                        <th> Dates </th>
+                        <th> Description </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>    <!-- Content line 1 of table -->
+                        <td>Nabila</td>
+                        <td>UMass Boston</td>
+                        <td>Information Technology</td>
+                        <td>Ongoing</td>
+                        <td>Pursuing a degree in Information Technology</td>
+                    </tr>
+                    <tr>    <!-- Content line 2 of table -->
+                        <td> </td>
+                        <td>State Street Corporation</td>
+                        <td>Financial Analyst</td>
+                        <td>2015 - 2024 </td>
+                        <td>Financial data analysis, securities valuation , and data quality control.</td>
+                    </tr>
+
+                
+                    <tr>    <!-- Content line 3 of table -->
+                        <td>Hewen</td>
+                        <td>Pawtucket RI</td>
+                        <td>Host</td>
+                        <td>August 2021 - Present</td>
+                        <td>Restaurant hosting and customer service </td>
+                    </tr>
+                    <tr>    <!-- Content line 4 of table -->
+                        <td> </td>
+                        <td>UMass Boston</td>
+                        <td>Information Technology</td>
+                        <td>Ongoing</td>
+                        <td>Pursuing a degree in Information Technology</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contact">
+
+         
+            <form id="contactForm" >
+
+            <h2>Contact Us </h2>
+            <h3>Our emails</h3>
+            <p>nabilafifchaouch@gmail.com</p>
+            <p>hewenchen07434@icloud.com</p>
+            <p>Please fill out the form below to get in touch with us.</p>
+
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name">
+                <p id="nameError" class="error-message"></p>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email">
+                <p id="emailError" class="error-message"></p>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="4" maxlength="200"></textarea>
+                <p id="charCounter"> <span id="count">0</span>/200</p>
+                 <p id="messageError" class="error-message"></p>
+
+                 <button type="submit">Submit</button>
+                
+            </form>
+           <p id="thankYouMessage"></p>   
+   
+           
+        </section>
+    </main>
+
+    <!-- Remember to update footer -->
+    <footer id="webFooter">
+        <p>Hewen &amp; Nabila | ITC 240 Portfolio | <span id="year"> </span>
+         <a id="footerLink" href="https://www.linkedin.com/in/nabila-afif-chaouch-7a147063/" target="_blank">LinkedIn</a> 
+            </p>
+     
+    </footer>
+    <script src="script.js" defer></script> 
+</body>
+</html>
+
