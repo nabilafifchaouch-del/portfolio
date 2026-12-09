@@ -6,7 +6,7 @@ Students: Hewen Chen and Nabila Afif Chaouch | UMB emails: N.AfifChaouch001@umb.
 We created this portfolio website to present our academic projects, technical skills, educational backgrounds, and professional experience. Our goal is to introduce ourselves to potential employers and demonstrate our abilities in information technology. Through this project, we applied what we learned in HTML, CSS, and JavaScript to build a responsive and interactive website.
 
 ## Live site 
-Not published 
+https://nabilafifchaouch-del.github.io/portfolio/
 
 ## Features
 
